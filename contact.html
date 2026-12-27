@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Polarity Rift</title>
+  <meta name="description" content="Get in touch with the Polarity Rift team for feedback, bug reports, or business inquiries." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; min-height: 100%;
+      background-color: #0b0f19;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: #f8fafc; line-height: 1.65;
+    }
+    .site-header {
+      width: 100%; max-width: 1160px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .brand-mark {
+      font-size: 16px; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase;
+      background: linear-gradient(90deg, #00f0ff 0%, #f8fafc 50%, #ff007f 100%);
+      background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none;
+    }
+    .site-nav { display: flex; gap: 18px; font-size: 13px; }
+    .site-nav a { color: #94a3b8; text-decoration: none; transition: color 0.15s ease; }
+    .site-nav a:hover { color: #00f0ff; }
+    .page-wrapper { width: 100%; max-width: 720px; margin: 0 auto; padding: 36px 20px 60px; }
+    .content-card {
+      background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px; padding: 36px 32px;
+    }
+    h1 { font-size: clamp(24px, 3.2vw, 34px); margin-bottom: 12px; }
+    p { color: #cbd5e1; font-size: 15px; margin-bottom: 18px; }
+    .contact-box {
+      padding: 20px; border-radius: 10px;
+      background: rgba(11, 15, 25, 0.75); border: 1px solid rgba(0, 240, 255, 0.25);
+      margin-bottom: 18px;
+    }
+    .contact-label {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
+      color: #94a3b8; margin-bottom: 4px;
+    }
+    .contact-email {
+      font-size: 18px; font-weight: 700; color: #00f0ff; text-decoration: none;
+    }
+    .contact-email:hover { text-decoration: underline; }
+    .site-footer {
+      width: 100%; border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: #06080f; padding: 24px 16px; text-align: center;
+      color: #64748b; font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 10px; }
+    .footer-links a { color: #94a3b8; text-decoration: none; }
+    .footer-links a:hover { color: #00f0ff; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand-mark">POLARITY RIFT</a>
+    <nav class="site-nav">
+      <a href="/">Play Game</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <article class="content-card">
+      <h1>Contact Us</h1>
+      <p>
+        Have feedback, spotted a bug, or want to reach out regarding partnerships or advertising on
+        <strong>Polarity Rift</strong>? Send us a message directly via email.
+      </p>
+
+      <div class="contact-box">
+        <div class="contact-label">Email</div>
+        <a href="mailto:youremail@example.com" class="contact-email">youremail@example.com</a>
+      </div>
+
+      <p style="font-size: 13px; color: #94a3b8; margin-bottom: 0;">
+        When reporting a gameplay issue, please include your device/browser type and a brief description of
+        what happened so we can reproduce and fix it quickly.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms &amp; Conditions</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <p>&copy; 2026 Polarity Rift. All rights reserved.</p>
+  </footer>
+</body>
+</html>

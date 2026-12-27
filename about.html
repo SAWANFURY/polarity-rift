@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Polarity Rift</title>
+  <meta name="description" content="Learn about Polarity Rift, a minimalist neon reflex arcade game designed for instant browser play." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; min-height: 100%;
+      background-color: #0b0f19;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: #f8fafc; line-height: 1.65;
+    }
+    .site-header {
+      width: 100%; max-width: 1160px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .brand-mark {
+      font-size: 16px; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase;
+      background: linear-gradient(90deg, #00f0ff 0%, #f8fafc 50%, #ff007f 100%);
+      background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none;
+    }
+    .site-nav { display: flex; gap: 18px; font-size: 13px; }
+    .site-nav a { color: #94a3b8; text-decoration: none; transition: color 0.15s ease; }
+    .site-nav a:hover { color: #00f0ff; }
+    .page-wrapper { width: 100%; max-width: 900px; margin: 0 auto; padding: 36px 20px 60px; }
+    .content-card {
+      background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px; padding: 36px 32px;
+    }
+    h1 { font-size: clamp(24px, 3.2vw, 34px); margin-bottom: 16px; }
+    h2 { font-size: 18px; color: #00f0ff; margin: 24px 0 10px; }
+    p { color: #cbd5e1; font-size: 15px; margin-bottom: 14px; }
+    .cta-link {
+      display: inline-block; margin-top: 12px; padding: 12px 28px;
+      border-radius: 999px; font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 13px; color: #0b0f19; text-decoration: none;
+      background: linear-gradient(135deg, #00f0ff 0%, #7dd3fc 50%, #ff007f 100%);
+    }
+    .site-footer {
+      width: 100%; border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: #06080f; padding: 24px 16px; text-align: center;
+      color: #64748b; font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 10px; }
+    .footer-links a { color: #94a3b8; text-decoration: none; }
+    .footer-links a:hover { color: #00f0ff; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand-mark">POLARITY RIFT</a>
+    <nav class="site-nav">
+      <a href="/">Play Game</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <article class="content-card">
+      <h1>About Polarity Rift</h1>
+      <p>
+        <strong>Polarity Rift</strong> was created as a fast, zero-friction arcade game that anyone can launch
+        and enjoy in seconds—no downloads, no accounts, and no cluttered menus.
+      </p>
+
+      <h2>Built for Speed &amp; Focus</h2>
+      <p>
+        Everything runs natively inside your browser using HTML5 Canvas and the Web Audio API. The synth
+        soundtrack, flip cues, phase-shift warnings, and shatter effects are generated procedurally in real
+        time so the game loads instantly even on slower mobile connections.
+      </p>
+
+      <h2>Simple Rules, High Ceiling</h2>
+      <p>
+        One button flips your polarity between Cyan and Magenta, while orbital nudging lets you chase
+        golden Overdrive Shield orbs. Surviving past phase-shifting rings at higher speeds rewards sharp
+        timing and pattern recognition.
+      </p>
+
+      <a href="/" class="cta-link">Play Now</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms &amp; Conditions</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <p>&copy; 2026 Polarity Rift. All rights reserved.</p>
+  </footer>
+</body>
+</html>
