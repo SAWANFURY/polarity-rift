@@ -466,6 +466,8 @@
     <a href="/" class="brand-mark">POLARITY RIFT</a>
     <nav class="site-nav" aria-label="Primary">
       <a href="#how-to-play">How to Play</a>
+      <a href="#strategy">Tips</a>
+      <a href="#devlog">Devlog</a>
       <a href="#mechanics">Mechanics</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -605,6 +607,54 @@
         <div class="faq-q">Can I play with sound muted?</div>
         <p>Yes. Click or tap the speaker icon in the top-right corner of the game stage at any time to mute or unmute the procedural soundtrack and sound effects.</p>
       </div>
+
+      <h2 id="strategy">Tips for High Scores</h2>
+      <p>
+        Once you cross a score of 15, ring speed ramps up quickly and hex/circle shapes begin overlapping in
+        tight rhythm. Here are a few habits that help push past your personal best:
+      </p>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Watch the Outer Edge, Not Your Core</h3>
+          <p>Keep your eyes focused slightly outside the orbit ring so you have time to read incoming colors and spot phase-shift warnings before they close in.</p>
+        </div>
+        <div class="info-card">
+          <h3>Use the Audio Cue</h3>
+          <p>Phase-shift rings trigger a distinct square-wave warning beep right as they flash white. If you play with sound on, you can react to polarity flips by ear even during chaotic high-combo runs.</p>
+        </div>
+        <div class="info-card">
+          <h3>Save Your Shield for Double Flips</h3>
+          <p>When you already have a golden Overdrive Shield active, stay aggressive on your combo multiplier. Use orbit nudging (<strong>A/D</strong> or arrows) mainly to grab replacement shields right after one breaks.</p>
+        </div>
+      </div>
+
+      <h2 id="devlog">Devlog &amp; Behind the Build</h2>
+      <p>
+        <strong>Polarity Rift</strong> started as an experiment to see how responsive and polished a zero-dependency
+        browser game could feel in a single HTML file—no heavy game engines, no external image sprites, and no
+        audio files to download.
+      </p>
+      <p>
+        <strong>Why procedural audio?</strong> Instead of loading MP3s that delay startup on mobile networks, the
+        game synthesizes its 112 BPM bassline, chord pads, polarity-flip chirps, shield chimes, and shatter
+        explosions directly through the Web Audio API. It also pauses automatically when you switch browser tabs.
+      </p>
+      <p>
+        <strong>Keeping it fair on every screen:</strong> The game loop uses clamped delta-time physics and
+        device-pixel-ratio scaling so ring speed feels identical on 60Hz laptops, 120Hz phones, and wide desktop
+        monitors.
+      </p>
+
+      <h2>Recent Updates</h2>
+      <div class="faq-item">
+        <div class="faq-q">v1.1 &mdash; Web Layout &amp; Accessibility Update</div>
+        <p>Added scrollable page structure, full How-to-Play documentation, keyboard focus improvements (spacebar only locks while actively playing), and dedicated privacy/policy pages.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">v1.0 &mdash; Core Launch</div>
+        <p>Initial release featuring Cyan/Magenta polarity flipping, hexagonal and circular rings, phase-shift warning flashes starting at score 8, Overdrive Shield orbs, combo multipliers up to x12, and procedural synth audio.</p>
+      </div>
+
     </article>
 
     <!-- AD SLOT 2: Below Guide Content -->
