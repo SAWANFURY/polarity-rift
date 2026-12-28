@@ -105,10 +105,12 @@
     }
 
     /* Safe Ad Slot Container */
+    /* Safe Ad Slot Container (150px buffer from game canvas per Google guidelines) */
     .ad-slot {
       width: 100%;
       max-width: 970px;
       min-height: 90px;
+      margin-top: 150px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -120,6 +122,11 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       overflow: hidden;
+    }
+
+    /* Reset margin for the second ad slot below the article */
+    .content-section + .ad-slot {
+      margin-top: 24px;
     }
 
     /* HUD Layer */
@@ -460,6 +467,7 @@
     <a href="/" class="brand-mark">POLARITY RIFT</a>
     <nav class="site-nav" aria-label="Primary">
       <a href="#how-to-play">How to Play</a>
+      <a href="/guide.html">Strategy Guide</a>
       <a href="#strategy">Tips</a>
       <a href="#devlog">Devlog</a>
       <a href="#mechanics">Mechanics</a>

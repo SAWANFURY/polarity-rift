@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strategy Guide &amp; Mechanics — Polarity Rift</title>
+  <meta name="description" content="Master Polarity Rift with this complete strategy guide covering phase-shift timing, Overdrive Shield spawn windows, orbit nudging, and x12 combo math." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; min-height: 100%;
+      background-color: #0b0f19;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: #f8fafc; line-height: 1.65;
+    }
+    .site-header {
+      width: 100%; max-width: 1160px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .brand-mark {
+      font-size: 16px; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase;
+      background: linear-gradient(90deg, #00f0ff 0%, #f8fafc 50%, #ff007f 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none;
+    }
+    .site-nav { display: flex; gap: 18px; font-size: 13px; }
+    .site-nav a { color: #94a3b8; text-decoration: none; transition: color 0.15s ease; }
+    .site-nav a:hover { color: #00f0ff; }
+    .page-wrapper { width: 100%; max-width: 920px; margin: 0 auto; padding: 36px 20px 60px; }
+    .content-card {
+      background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px; padding: 36px 32px;
+    }
+    h1 { font-size: clamp(24px, 3.2vw, 34px); margin-bottom: 12px; }
+    .lead { color: #94a3b8; font-size: 16px; margin-bottom: 24px; }
+    h2 { font-size: 19px; color: #00f0ff; margin: 28px 0 10px; }
+    p { color: #cbd5e1; font-size: 15px; margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 16px; color: #cbd5e1; font-size: 15px; }
+    li { margin-bottom: 8px; }
+    .tier-table {
+      width: 100%; border-collapse: collapse; margin: 16px 0 22px; font-size: 14px;
+    }
+    .tier-table th, .tier-table td {
+      text-align: left; padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .tier-table th {
+      color: #00f0ff; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em;
+    }
+    .tier-table td { color: #cbd5e1; }
+    .cta-link {
+      display: inline-block; margin-top: 16px; padding: 12px 28px;
+      border-radius: 999px; font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 13px; color: #0b0f19; text-decoration: none;
+      background: linear-gradient(135deg, #00f0ff 0%, #7dd3fc 50%, #ff007f 100%);
+    }
+    .site-footer {
+      width: 100%; border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: #06080f; padding: 24px 16px; text-align: center;
+      color: #64748b; font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 10px; }
+    .footer-links a { color: #94a3b8; text-decoration: none; }
+    .footer-links a:hover { color: #00f0ff; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand-mark">POLARITY RIFT</a>
+    <nav class="site-nav">
+      <a href="/">Play Game</a>
+      <a href="/guide.html">Strategy Guide</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <article class="content-card">
+      <h1>Polarity Rift Strategy Guide</h1>
+      <p class="lead">
+        A deep breakdown of ring pacing, phase-shift warning windows, Overdrive Shield spawns, and how to
+        maximize your score multiplier on both desktop and mobile.
+      </p>
+
+      <h2>1. How the Combo Multiplier Works</h2>
+      <p>
+        Every time you absorb a matching Cyan or Magenta ring, your score increases by your current combo
+        multiplier, and your combo increments by 1—up to a cap of <strong>x12</strong>.
+      </p>
+      <ul>
+        <li><strong>Rings 1&ndash;11:</strong> Your score ramps up through triangular progression (1 + 2 + 3 + ... + 11 = 66 points).</li>
+        <li><strong>Ring 12 onward:</strong> Every cleared ring awards a flat <strong>12 points</strong> as long as your run stays alive.</li>
+        <li><strong>Shield impact:</strong> Absorbing a mismatched ring with an active Overdrive Shield saves your run without resetting your score or combo multiplier.</li>
+      </ul>
+
+      <h2>2. Reading Phase-Shift Rings Early</h2>
+      <p>
+        Once your score hits <strong>8</strong>, incoming rings gain a chance to phase-shift mid-flight.
+        Instead of guessing, watch for the two synchronized signals:
+      </p>
+      <ul>
+        <li><strong>Visual flash:</strong> The ring rapidly alternates between white and its opposite polarity color for roughly half a second before locking into its new polarity.</li>
+        <li><strong>Audio cue:</strong> A short square-wave warning tone plays the instant the flash window begins. Playing with sound on makes double-shifts significantly easier to track during fast runs.</li>
+      </ul>
+      <p>
+        As your score climbs past 25, phase-shift probability scales up toward 45%. Train yourself to wait
+        for the flash to finish rather than pre-flipping early.
+      </p>
+
+      <h2>3. Mastering Orbit Nudging &amp; Shield Orbs</h2>
+      <p>
+        When you don&rsquo;t currently have a shield active, golden <strong>Overdrive Shield</strong> orbs
+        spawn roughly every 14 to 22 seconds along your orbit track and remain available for 9 seconds.
+        Hold <strong>A / D</strong> or the <strong>Left / Right Arrow keys</strong> to adjust your orbital
+        speed and intercept the orb before it fades.
+      </p>
+
+      <h2>4. Personal Best Milestones</h2>
+      <table class="tier-table">
+        <thead>
+          <tr>
+            <th>Score</th>
+            <th>Rank</th>
+            <th>What You&rsquo;ve Mastered</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>0 &ndash; 15</td>
+            <td>Initiate</td>
+            <td>Basic Cyan/Magenta flipping and early rhythm</td>
+          </tr>
+          <tr>
+            <td>16 &ndash; 66</td>
+            <td>Rift Runner</td>
+            <td>Surviving initial phase-shift rings and reaching x12 combo</td>
+          </tr>
+          <tr>
+            <td>67 &ndash; 150</td>
+            <td>Pulse Breaker</td>
+            <td>Consistent high-speed flips and shield recovery</td>
+          </tr>
+          <tr>
+            <td>151+</td>
+            <td>Polarity Master</td>
+            <td>Reading overlapping phase-shift waves by sight and ear</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <a href="/" class="cta-link">Back to Game</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms &amp; Conditions</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <p>&copy; 2026 Polarity Rift. All rights reserved.</p>
+  </footer>
+</body>
+</html>
