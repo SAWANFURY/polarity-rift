@@ -29,6 +29,68 @@
       line-height: 1.6;
     }
 
+    /* Mobile Layout Fixes (phones & narrow screens) */
+    @media (max-width: 768px) {
+      .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px 16px;
+      }
+
+      .site-nav {
+        width: 100%;
+        gap: 14px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 2px;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .site-nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      /* Give the game room to breathe on portrait phones instead of clipping */
+      #stage-container {
+        aspect-ratio: 4 / 3;
+        min-height: 290px;
+        max-height: 70vh;
+        border-radius: 10px;
+      }
+
+      .overlay {
+        padding: 16px;
+      }
+
+      .subtitle {
+        margin-bottom: 18px;
+      }
+
+      .cta-btn {
+        padding: 12px 34px;
+      }
+
+      .hint-bar {
+        margin-top: 14px;
+        gap: 8px;
+        font-size: 11px;
+      }
+
+      /* Keep ad buffer safe without a massive empty void on small screens */
+      .ad-slot {
+        margin-top: 64px;
+        min-height: 70px;
+        font-size: 11px;
+        padding: 0 10px;
+        text-align: center;
+      }
+
+      .content-section {
+        padding: 22px 18px;
+      }
+    }
+
     /* Top Brand Header */
     .site-header {
       width: 100%;
